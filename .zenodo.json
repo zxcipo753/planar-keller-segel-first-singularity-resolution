@@ -1,0 +1,39 @@
+{
+  "title": "Strong resolution, collision scales and multiplicities at the first singular time of planar Keller–Segel flow",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Wu, Peiwei",
+      "orcid": "0009-0008-3096-1669",
+      "affiliations": []
+    },
+    {
+      "name": "Peng, Qian",
+      "orcid": "0009-0009-2486-2485",
+      "affiliations": []
+    }
+  ],
+  "description": "<p>For the planar parabolic–elliptic Keller–Segel equation with Newtonian field, we prove strong L¹ resolution at the first singular time for smooth bounded nonnegative integrable data of mass M &gt; 8π. No moment or entropy condition is imposed. The profiles are centered at moving maxima and the remainder is fixed. We also classify critical ancient solutions and nonzero entire solutions of uniformly bounded mass.</p><p>At each singular point the parabolically rescaled maxima converge in fixed coordinates. An exterior flux matrix determines the limiting fractions of squared widths and the logarithmic rate. The angular profile of the terminal density gives a multiplicative equivalent for each width. A weighted elliptic energy estimate separates the two-core rate from the one-core rate.</p><p>The first singular time and terminal measure depend continuously on the initial data. A single point of multiplicity n occurs exactly when M &gt; 8πn. For every admissible n ≥ 2 we construct smooth compactly supported data whose limiting configuration is a regular polygon.</p>",
+  "version": "v1.0.0",
+  "publication_date": "2026-12-26",
+  "license": "MIT",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "Keller–Segel equation",
+    "chemotaxis",
+    "finite-time blow-up",
+    "soliton resolution",
+    "ancient solutions",
+    "mass quantization",
+    "collision scales"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/zxcipo753/planar-keller-segel-first-singularity-resolution",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
