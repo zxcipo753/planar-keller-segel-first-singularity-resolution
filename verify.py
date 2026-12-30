@@ -583,22 +583,22 @@ def check(p, msg):
 
 
 # Non-rational inputs. L = log 2, e, and S = integral of sgn(t-1)e^-t/(t+1).
-# Sign changes at 1. Truncate at t=255 and put v=t+1. Integrate the
-# Taylor polynomial of exp(-v) against dv/v. The endpoint logs are 6 L.
+# Sign changes at 1. Truncate at t=511 and put v=t+1. Integrate the
+# Taylor polynomial of exp(-v) against dv/v. The endpoint logs are 7 L.
 e0 = sum(Q(1, fac(j)) for j in range(161))
 de = Q(2, fac(161))
 L0 = sum(Q(2, (2 * j + 1) * 3 ** (2 * j + 1)) for j in range(170))
 dL = Q(3, 3**341)
-S0 = 6 * L0 + sum(
-    Q((-1) ** j * (256**j - 2 * 2**j + 1), j * fac(j)) for j in range(1, 1101)
+S0 = 7 * L0 + sum(
+    Q((-1) ** j * (512**j - 2 * 2**j + 1), j * fac(j)) for j in range(1, 2101)
 )
-dS = 6 * dL + Q(256**1101, 1101 * fac(1101))
+dS = 7 * dL + Q(512**2101, 2101 * fac(2101))
 signed_moment = S0 * e0
-err = (e0 + de) * dS + abs(S0) * de + Q(1, 1) / e0**255
+err = (e0 + de) * dS + abs(S0) * de + Q(1, 1) / e0**511
 # Every moment is a linear combination of 1, 1/e, S.
-# Keep the numerators in units of 10^-100. The propagating moment
+# Keep the numerators in units of 10^-150. The propagating moment
 # errors are handled in a separate pass through the squared residuals.
-U = 10**100
+U = 10**150
 inv = U // e0
 sn = signed_moment * U // 1
 
@@ -718,7 +718,7 @@ def dq(a, b):
     )
 
 
-B = 10**60
+B = 10**82
 
 
 def propose(lo, hi, gram, g):
@@ -726,7 +726,7 @@ def propose(lo, hi, gram, g):
     a = [(m - 2 * j, j) for m in range(lo, hi + 1) for j in range(m // 2 + 1)]
     n = len(a)
     with localcontext() as ctx:
-        ctx.prec = 88
+        ctx.prec = 124
         h = [[Dec(gram(i, j)) for j in a] + [Dec(-g(i))] for i in a]
         for k in range(n):
             pivot = h[k]
@@ -814,9 +814,9 @@ def dual(R):
 
 def eval_upper(poly, scale):
     """Return a rational upper bound after collecting the full square."""
-    # Each moment of negative d-degree has m <= 60 here. For k>=0
+    # Each moment of negative d-degree has m <= 92 here. For k>=0
     # the moment is exact. For base(-1,-2,-3) error is <= 10/U.
-    # For 0<=l<=60 base(l) error <= 16*l!/U by binomial expansion.
+    # For 0<=l<=90 base(l) error <= 16*l!/U by binomial expansion.
     # The factor 3^r from translating (v-2)^r is included explicitly.
     v = 0
     error = 0
@@ -824,7 +824,7 @@ def eval_upper(poly, scale):
         v += x * ug(m, k)
         if k < 0:
             rr = m + 2 * k + 1
-            check(0 <= rr <= 60, "translation bound")
+            check(0 <= rr <= 90, "translation bound")
             error += abs(x) * 100 * 3**rr * fac(rr)
     den = scale * B * B * U
     check(0 <= error * 10**12 < den and v > error, "moment accuracy")
@@ -832,14 +832,14 @@ def eval_upper(poly, scale):
 
 
 def pair():
-    check(err < Q(1, 10**105) and de < Q(1, 10**200), "Taylor bounds")
+    check(err < Q(1, 10**155) and de < Q(1, 10**200), "Taylor bounds")
     check(U / (e0 + de) >= inv - 1 and U / e0 < inv + 1, "inverse exponential rounding")
     check(2 * (e0 + de) ** 2 < 16 and 5 * 16 < 100, "signed moment coefficient budget")
-    P = propose(3, 22, uq, cross)
+    P = propose(3, 38, uq, cross)
     P.update({(0, 0): B, (1, 0): B, (2, 0): B // 2})
-    R = propose(0, 24, dq, dg)
-    check(all(i >= 0 and j >= 0 and i + 2 * j <= 22 for i, j in P), "primal degree")
-    check(all(i >= 0 and j >= 0 and i + 2 * j <= 24 for i, j in R), "dual degree")
+    R = propose(0, 40, dq, dg)
+    check(all(i >= 0 and j >= 0 and i + 2 * j <= 38 for i, j in P), "primal degree")
+    check(all(i >= 0 and j >= 0 and i + 2 * j <= 40 for i, j in R), "dual degree")
     upper = eval_upper(primal(P), 1)
     lower = 4 / eval_upper(dual(R), 16)
     check(Q(33235, 100000) < lower < upper < Q(33245, 100000), "two-pole enclosure")
@@ -847,8 +847,8 @@ def pair():
     check(3 * upper < 1, "strict comparison to 1/3")
     lo = lower * 10**9 // 1
     hi = upper * 10**9 // 1 + 1
-    check((lo, hi) == (332359366, 332448777), "outward rounding at nine decimal places")
-    check(hi - lo == 89411, "outward interval width in billionths")
+    check((lo, hi) == (332416732, 332444512), "outward bounds at nine decimal places")
+    check(hi - lo == 27780, "interval width in billionths")
     print(f"PASS  certified trial bounds   0.{lo:09d} < Gamma(pair) < 0.{hi:09d} < 1/3")
 
 
@@ -881,16 +881,14 @@ def polygons():
         "square",
     )
     check(int_shift(5, 2) - 4 * 8 * int_shift(2, 2) == 552, "triangle polynomial")
-    # Odd/even alternating truncations of exp(-1/16). Only a lower
-    # bound on a^j(1-a) is needed. Round outwards once to 20 places.
-    s = sum(Q((-1) ** i, 16**i * fac(i)) for i in range(14))
-    z = 10**20
-    al, ah = Q((s * z) // 1, z), Q(((s + Q(1, 16**14 * fac(14))) * z) // 1 + 1, z)
-    total = Q(552)
-    for j in range(112):
-        t = 2 + Q(j, 16)
-        total += 64 * (7 - 64 / (t**3 + 8)) / (t + Q(1, 16)) * al**j * (1 - ah)
-    check(total > threshold * 432, "triangle remainder")
+    # Concavity and the three chords on [2,4], followed by Jensen.
+    check(max(7*x + Q(320,x) for x in (8,64)) < 472, "triangle concavity")
+    for t, h in [(Q(2),15), (Q(5,2),17), (Q(3),17), (Q(4),15)]:
+        check((7 - 64/(t**3+8))/t >= Q(h,10), "triangle chord endpoint")
+    a = Q(61,100)
+    check(a*a*e0 > 1, "exponential half step")
+    lower = Q(19,10) - 2*a/5 - a*a/5 - 7*a**4/90
+    check(lower > Q(157,100) and 552+64*Q(157,100)>threshold*432, "triangle remainder")
     I = int_shift(5, 3) - 36 * int_shift(3, 3) + 567 * int_shift(1, 3) - 5832 // 6
     check(I == 696, "line triple division")
     check(
@@ -908,7 +906,32 @@ def polygons():
         )
     for j in range(35):
         check((j + 1) ** 2 == C(j + 2, 2) + C(j + 1, 2), "angular series coefficient")
-    print("PASS  polygon induction and both triple estimates")
+    # Point-energy Hessian on sample polygons. At a nontrivial nth root w,
+    # 1/(1-w) = -sum(j*w**j for j in range(n))/n. Sum the difference
+    # of the two powers over all roots, with zero contribution at w=1.
+    for n in range(2, 19):
+        for k in range(n):
+            num = sum(a*b*((a+b) % n == 0) - a*b*((a+b+k+1) % n == 0)
+                      for a in range(n) for b in range(n))
+            check(2*num == n*(n-1-k*(n-k)), "polygon Hessian mode")
+            if k:
+                check((2*abs(num) == n*(n-1)) == (n == 7 and k in (3, 4)),
+                      "extra polygon null modes")
+    # Sum a product of geometric polynomials over nontrivial seventh roots.
+    def heptagon_sum(indices):
+        a = [1]
+        for k in indices:
+            b = [0]*(len(a)+k)
+            for i, v in enumerate(a):
+                for j in range(k+1):
+                    b[i+j] += v
+            a = b
+        return 7*sum(a[::7])-sum(a)
+
+    lists = [(3, 4, 0), (3, 3, 1), (4, 4, 6), (3, 3, 4, 4)]
+    check([heptagon_sum(t) for t in lists] == [-6, -18, 0, 34], "heptagon sums")
+    check(102 - Q(24**2, 4*12) - Q(36**2, 4*6) == 36, "heptagon quartic")
+    print("PASS  polygon induction, sample Hessian modes, heptagon and both triple estimates")
 
 
 def identities():
@@ -1032,6 +1055,18 @@ def center_and_ring():
         8 * (2 * hi) ** 4
     )
     check(L * S > threshold, "four collinear poles")
+    # Repeated entries in the noncollinear four-point calculation.
+    k, A = sp.symbols("k A")
+    f1 = 4/(1+(k+2)*A) - k**2/(1+k*(k+2)*A) - 1/(1-A)
+    f2 = 1/(1-k*A) - 1/(1+(k+2)*A) - (1+k)/(1+k*(k+2)*A)
+    q = 3*k*(k+2)*A**2 - 1
+    bracket = k+1+(k-3)*(k+2)*A
+    cleared = (1+(k+2)*A)*(1+k*(k+2)*A)
+    check(sp.cancel(f2*cleared*(1-k*A)-(k+1)*q) == 0, "four-point constraint")
+    rem = sp.rem(sp.cancel(f1*cleared*(1-A)), q, A)
+    check(sp.expand(rem+(k-1)*bracket) == 0, "four-point reduction")
+    check(sp.expand(3*k*(k+1)**2-(k-3)**2*(k+2)-2*(k-1)*(k+3)**2) == 0,
+          "four-point elimination")
     # Collinear ODE for the monic roots of degrees 3 and 4.
     for coeff in [[0, -3, 0, 1], [3, 0, -6, 0, 1]]:
         n = len(coeff) - 1
@@ -1040,6 +1075,27 @@ def center_and_ring():
                 (j + 1) * (j + 2) * (coeff + [0, 0])[j + 2] + (n - j) * coeff[j] == 0,
                 "Hermite ODE",
             )
+    # Orbit currents: multiply each complex gradient by f^2.
+    # Polynomials in z use an independent formal constant c = b^(m/2).
+    z, c = sp.symbols("z c")
+    for m in (2, 3, 4, 7, 12):
+        f = z*(z**m-c)
+        currents = (1/z, z**(m-1)/(z**m-c))
+        moments = []
+        for current in currents:
+            poly = sp.Poly(sp.cancel(f**2*current),z)
+            moments.append(sum(fac(i)*coef**2 for (i,), coef in poly.terms()))
+        D0, D1 = fac(2*m+1), c**2*fac(m+1)
+        check(moments == [D0+4*D1+c**4, D0+D1], "orbit current moments")
+    # Energy defect, positive test and logarithm of the same-size ratio.
+    cost, energy, G, V, U, Y = sp.symbols("cost energy G V U Y", positive=True)
+    check(sp.cancel(energy-4*2*pi/cost+4*pi/cost-(energy-4*pi/cost)) == 0,
+          "current defect")
+    check(sp.cancel(V**2-G*(2*U*V/Y-U**2*G/Y**2)-(V-U*G/Y)**2) == 0,
+          "central test square")
+    x = sp.Symbol("x")
+    check(sp.series((2/x-3)*sp.log(1+x)-1, x, 0, 2).removeO() == 1-4*x,
+          "rate ratio correction")
     # Finite budget examples. No topological conclusion is inferred by sampling.
     for m in range(2, 32):
         sigma = Q(1, 2 * (m + 1))
@@ -1057,7 +1113,7 @@ def center_and_ring():
             site = (1 + sigma) * min(1, 2 - 2 * x)
             vertex = (1 + sigma) * min(1, 2 * x)
             check(max(site, vertex) == 1 + sigma and site < m, "short-time edge")
-    print("PASS  center and ring, collinear four, sample orbit budgets")
+    print("PASS  center and ring, four-point comparisons and elimination, sample orbit budgets")
 
 
 def outer_radius():
@@ -1080,6 +1136,14 @@ def outer_radius():
 
 
 def action_checks():
+    # Test the reciprocal-density identity for k=1/tau. Work in one
+    # coordinate with A=(log u)_x, B=c_x; the reaction is separate.
+    k, A, Bx, Ax, Bxx = sp.symbols("k A B Ax Bxx")
+    density = -k*(Ax + A**2 - Bxx - A*Bx) - k*Bxx
+    transport = -k*(Ax + A*(-k*A-Bx)) - k*(1+k)*A**2
+    check(sp.expand(density-transport) == 0, "reciprocal density cancellation")
+    check([Q(1,2)+1/p-1/q for p,q in [(Q(1),Q(12,7)),(Q(3,2),Q(3))]]
+          == [Q(11,12),Q(5,6)] and Q(1,2)+Q(1,3)==Q(5,6), "heat exponents")
     # Log-energy comparison, transfer scale, and the annular estimates.
     # If F'= -D and -F <= C(1+log(1+D)), then the exponential
     # integrating factor uses the derivative of A+t, where A'=D.

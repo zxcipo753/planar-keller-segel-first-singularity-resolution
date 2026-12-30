@@ -13,7 +13,7 @@ contact:
   - family-names: Peng
     given-names: Qian
     email: "qianpeng@student.unimelb.edu.au"
-version: "v2.0.0"
+version: "2.0.1"
 date-released: "2026-12-26"
 license: MIT
 repository-code: "https://github.com/zxcipo753/planar-keller-segel-first-singularity-resolution"

@@ -45,21 +45,22 @@ at the first singular time of planar Keller--Segel flow}
 \begin{document}
 \maketitle
 \begin{abstract}
-We study the density at the first singular time of two planar Keller--Segel
-systems. For a diffusing signal with any relaxation time $\tau>0$, a
-uniform local mass gap below $16\pi$ on the parabolic scale gives strong
-$L^1$ resolution into simple $8\pi$ peaks and a fixed remainder. This holds
-without symmetry for $M<16\pi$ and, by a separate argument, under cyclic
-symmetry of order $k$ for $M<8\pi k$. Both conclusions assume finite-time
-blow-up. For the Newtonian field we prove strong resolution at every
-supercritical mass without a moment or entropy hypothesis. At each
-collision the rescaled maxima converge in fixed coordinates. A weighted
-Dirichlet problem determines their relative widths and logarithmic rate.
-We give certified two-sided trial bounds for a pair and construct smooth
-data producing a central peak surrounded by a regular polygon. Finally we
-characterize the measures admitting forward Newtonian solutions when the
-symmetrized interaction retains all its diagonal mass. This condition
-excludes continuation from every first singular trace of the regular flow.
+For smooth bounded nonnegative data of finite mass $M>8\pi$ on the
+plane, Newtonian Keller--Segel flow reaches a finite first singular time
+and resolves in strong $L^1$ into $8\pi$ profiles and a fixed remainder.
+No moment or entropy assumption is needed. At each collision the maxima
+converge in fixed parabolic coordinates. A weighted Dirichlet problem
+determines their relative widths and logarithmic rate. We realize every
+multiplicity $n$ with $8\pi n<M$. For $n\ge3$ this includes a central
+peak colliding with a regular orbit of $n-1$ peaks. The terminal trace admits no continuation
+by the symmetrized equation retaining the full diagonal pair mass.
+For a diffusing signal with any relaxation time $\tau>0$, assume a
+classical flow of conserved finite mass with finite-time blow-up and,
+on compact positive time strips, bounded density and signal gradient
+bounded in $L^2$ uniformly in time. A uniform local mass gap
+below $16\pi$ on the parabolic scale is then equivalent to strong
+resolution with simple atoms. There is just one peak for $M\le16\pi$,
+or for $M\le8\pi k$ under cyclic symmetry of both components of order $k\ge2$.
 \end{abstract}
 
 \section{Two signal laws at the first singularity}\label{sec:1}
@@ -96,7 +97,8 @@ $\nabla c$ bounded in time with values in $L^2(\R^2)$. We take the
 heat solution for $c$ up to one additive constant. In particular one may
 start on a positive slice with $u\in L^1\cap L^\infty$ and $c\in H^1$.
 We assume that $T$ is the first singular time for \eqref{x:1}, with
-$\limsup_{t\uparrow T}\|u(t)\|_\infty=\infty$. No moment or absolute
+$\limsup_{t\uparrow T}\|u(t)\|_\infty=\infty$. These hypotheses apply
+throughout the plane results for a diffusing signal. No moment or absolute
 entropy assumption is needed.
 
 \begin{result}[Strong resolution for a diffusing signal]\label{res:A}
@@ -116,8 +118,9 @@ $u_*\in L^1$ such that as $t\uparrow T$,
  \end{aligned}
 \end{equation*}
 One can use $C^1$ branches of nondegenerate local maxima with
-$\lambda_j^2=8/u(\xi_j,t)$. In particular, for $M<16\pi$ there is exactly
-one peak, without any symmetry assumption.
+$\lambda_j^2=8/u(\xi_j,t)$. Conversely, \eqref{x:3} implies \eqref{x:2}.
+For $M\le16\pi$ the gap is automatic and there is exactly one peak,
+without any symmetry assumption.
 \end{result}
 
 The hypothesis is local. It allows a large total mass divided among
@@ -135,18 +138,21 @@ Assume the bound in \eqref{x:4} for some $0<t_0<T$ in place of
 $\|u(t)\|_\infty\le C(T-t)^{-N}$ or from a uniform mass gap below
 $16\pi$ on all balls of radius $b(T-t)^N$ at late times, with $b,N>0$.
 There is a terminal trace $u_*\,dx+\sum_j m_c n_j\delta_{a_j}$, with
-finitely many positive integers $n_j$. There are common scales
-$d_i\downarrow0$ such that for each $j$ the local limit about $(a_j,T)$
-at scale $d_i$ is $m_c n_j\delta_0$ throughout negative rescaled time.
+finitely many positive integers $n_j$. There is a set of integers
+$\mathcal K\subset\mathbb N$ of natural density one such that,
+as $k\to\infty$ in $\mathcal K$, the rescaled measures about each
+$(a_j,T)$ converge vaguely to $m_c n_j\delta_0$, locally uniformly
+in rescaled time in $(-\infty,0]$ and uniformly over all scales
+$2^{-k-1}\le d\le2^{-k}$. At time zero we rescale the terminal trace.
 If all $n_j=1$, then \eqref{x:2} holds and Theorem~\ref{res:A} applies.
 \end{result}
 
 The trace in Theorem~\ref{res:B} is unique along the full time variable.
-Its assertion about the rescaled evolution is subsequential. Neither
+The assertion about the rescaled evolution allows exceptional scales. Neither
 the possible formation of a multiple atom on finer scales nor a
 logarithmic width law for \eqref{x:1} is settled here. On smooth bounded domains, Heihoff and Winkler~\cite[Theorem~1.3 and Corollary~1.4]{HW}
 prove lower bounds along sequences near blow-up points. To pass to every prescribed time we shall
-compare the finite parts of two localized energies.
+compare the finite parts of the localized energy at two times.
 
 \subsection{The Newtonian field}\label{intro:newton}
 
@@ -202,12 +208,12 @@ The centers can be taken at nondegenerate local maxima, with
 
 The convergence in \eqref{eq:1} holds as \(t\uparrow T\) without extraction.
 The same \(u_*\) is the density of the nonatomic part of the terminal
-measure. No weighted integrability or entropy condition is imposed on
-\(u_0\). Section~\ref{sec:15.3} gives a separate consequence for mild
+measure. Its integral is positive by transport on a regular disk.
+No weighted integrability or entropy condition is imposed on \(u_0\). Section~\ref{sec:15.3} gives a separate consequence for mild
 solutions with general nonnegative \(L^1\) data.
 
 \begin{theorem}[Rigidity]\label{thm:2}
-A nonnegative classical solution of mass \(m_c\) on a past half-line is
+A nonnegative classical Newtonian solution of mass \(m_c\) on a past half-line is
 one fixed \(Q_{\lambda,\xi}\). The same conclusion holds for every nonzero
 nonnegative classical solution on \(\R^2\times\R\) with
 \(\sup_t\int u(t)<\infty\). Local \(C^{2,1}\) regularity and the Newtonian
@@ -224,10 +230,12 @@ a positive vector \(v\) of sum one and a number \(\ell>0\) from \(P\) such that
  \frac{\log(d/\lambda_j)}{\sqrt s}\longrightarrow\sqrt{\ell/(4\pi)}.
 \]
 The sum is over this cluster alone. Formula~\eqref{eq:67} recovers the widths
-to relative error \(o(1)\) from \(u_*\). Theorem~\ref{thm:4} proves
+to relative error \(o(1)\) from \(u_*\) once \(P\) is known. For collinear and regular polygonal configurations
+even the centers \(a+dP_j\) can be used in the strong decomposition
+(Section~\ref{sec:16}). Theorem~\ref{thm:4} proves
 continuity of \(T\) and of the terminal measure and realizes every
 multiplicity allowed by \(8\pi n<M\), with smooth compactly supported data.
-For \(n\ge2\) the examples have a regular polygon as their limiting
+For $n\ge2$ one can choose a regular polygon as the limiting
 configuration.
 
 \subsection{Critical atoms and the collision rate}\label{intro:more}
@@ -270,7 +278,7 @@ $\Gamma(P)=\ell(P)/(4\pi)$, the square of the logarithmic slope in
 negative definite matrix. Its dominant mode has the variational
 description \eqref{x:33}. Primal and dual trials give the certified bounds
 \[
-        0.332359366<\Gamma_{\rm pair}<0.332448777<1/3.
+        0.332416732<\Gamma_{\rm pair}<0.332444512<1/3.
 \]
 For every three- or four-point equilibrium, every regular polygon with
 at least three vertices and every regular polygon with an additional
@@ -284,13 +292,13 @@ with $b=n-1$,
 
 Thus the logarithmic slope can be arbitrarily small. The radius
 criterion in Section~\ref{xsec:15.3} also applies without symmetry.
-A strict comparison for all asymmetric equilibria with five or more
-points remains open. The convergence of the variational bounds and
+The radius test does not settle the comparison for all asymmetric
+equilibria with five or more points. The convergence of the variational bounds and
 the accuracy of individual trials are separate assertions.
 
 \subsection{Cyclic symmetry and the radial disk}\label{intro:disk}
-For the radial Neumann disk with $\tau=\beta=1$, \textbf{Hongyun Peng
-and Lingda Xu}~\cite[Theorem~1.1 and Propositions~3.1 and~3.3]{PX}
+For the radial Neumann disk with $\tau=\beta=1$, Hongyun Peng
+and Lingda Xu~\cite[Theorem~1.1 and Propositions~3.1 and~3.3]{PX}
 already proved $m=8\pi$ in AIM Problem~373~\cite{AIM}, together with
 full-time strong $L^1$ resolution and a width $o(\sqrt{T-t})$.
 Their preprint of December 7, 2026
@@ -298,13 +306,14 @@ Their preprint of December 7, 2026
 normalizes by the half-mass radius and also identifies the radial signal
 gradient. Our proof by transport on selected scales is an independent
 alternative proof of their mass equality. We use the same two radial
-estimates of Mao, Liu and Li~\cite{MLL}. The plane result and the
+estimates of Mao, Liu and Li~\cite{MLL} and give a short derivation
+of both (see also \cite[Appendix~A]{PX}). The plane result and the
 localization for arbitrary relaxation time use a different energy
 argument.
 
 \begin{result}[Symmetry]\label{res:E}
 Suppose both components of \eqref{x:1} are invariant under rotation
-of order $k\ge2$ about a fixed point and $M<8\pi k$. Then the decomposition
+of order $k\ge2$ about a fixed point and $M\le8\pi k$. Then the decomposition
 \eqref{x:3} holds with just one term, centered at that point, without
 assuming \eqref{x:2}. This covers radial solutions of any finite mass.
 
@@ -336,7 +345,16 @@ singular point of multiplicity $m+1$. Its parabolic configuration consists
 of the origin and the vertices of a regular $m$-gon of radius
 $2\sqrt{m+1}$. For $m=2$ these are two antipodal points and their
 midpoint. The strict budget is necessary. In particular both possible
-three-point shapes occur.
+three-point shapes occur. For this configuration write $\Gamma_m^\circ$
+for the squared slope, and $v_0,v_1$ for the limiting squared-width
+fractions at the center and at one vertex. As $m\to\infty$,
+\[
+ \frac{\Gamma_m^\circ}{\Gamma_{m+1}}=e\big(1-4/m+O(m^{-2})\big),\qquad
+ \frac{v_0}{v_1}=m^4 e^{-(m+1)}
+ \big(1+2\Gamma_m^\circ+o(\Gamma_m^\circ)\big).
+\]
+Here $\Gamma_{m+1}$ is for the regular polygon of the same total
+multiplicity. The limit in time defining the fractions is taken first.
 \end{result}
 
 The point arrangements are classical. The construction in
@@ -377,6 +395,9 @@ terminal density. The elliptic lemma is a proved result. Their nonlinear
 construction is a formal asymptotic analysis. We derive the exterior equation for arbitrary solutions,
 including zero limiting source coefficients, and use the fluxes to select the
 relative amplitudes.
+In a separate announcement \cite[Theorem~3.1]{SSVpoints} the same
+authors construct data with $n$ distinct blow-up points. Here
+multiplicity $n$ means $n$ profiles arriving at a single point.
 
 Collot, Ghoul, Masmoudi and Nguyen~\cite[Theorem~1.1]{CGMNstable} give
 a precise one-core scale and continuity of the blow-up time and point on
@@ -440,7 +461,17 @@ fixed time horizon \(H_0\). Only then do we let \(H_0\to\infty\).
 The small cutoff remains inside the original plateau with the same center.
 \end{itemize}
 
-The last comparison excludes exponential decay of the rescaled cores.
+In particular, the scale law rests on two relations for the excess
+$e_j$ above $8\pi$ in the $j$th cell. With $\sigma_j=\lambda_j/d$,
+$B\sim\max_j\sigma_j^2$ and $L=|\log B|$, they read
+\[
+ 4e_j=m_c L\sigma_j^2+o(BL),\qquad
+ e'=F(P)(\sigma_j^2)_j+o(B)
+\]
+along sequences with limiting tuple $P$. The first relation counts
+the logarithmic moment inside the cell. The second tests only its
+boundary. A vanishing relative width is allowed in both passages.
+The last comparison above excludes exponential decay of the rescaled cores.
 The flux sign along subsequences gives \eqref{eq:61}, making the error
 in the gradient equation integrable. Once the centers converge, one fixed
 matrix selects the ratios. The excess also detects a putative continuation
@@ -855,7 +886,7 @@ For clarity we include the elementary stationary classification under the bounds
 It is also a case of the Liouville classification of Chen and Li~\cite{CL}. If at a positive
 smooth bounded finite-mass slice $w$ one has $\nabla w=w(K*w)$, then $v=\log w$ satisfies
 $-\Delta v=e^v$ and $\nabla v=K*w$. The gradient is bounded and vanishes at infinity. Indeed the
-near part at distance $<h$ is $O(h\|w\|_\infty)$, the part at distance $>R$ is $O(m_c/R)$, and
+near part at distance $<h$ is $O(h\|w\|_\infty)$, the part at distance $>R$ is bounded by $\|w\|_1/(2\pi R)$, and
 the intervening part vanishes as the observation point escapes for fixed $h,R$. Elliptic
 regularity gives smoothness.
 
@@ -890,8 +921,7 @@ U=U(K*U)$. Indeed, denoting that interval by $J$ and using Cauchy--Schwarz,
    (m_c|J|)^{1/2}\left(\int_J \mathcal D(U_i(s))\,ds\right)^{1/2}\longrightarrow0 .
 \]
 The flux converges distributionally to the limiting flux by local uniform convergence of the
-densities and fields. Continuity gives the identity also at zero. By Section~\ref{sec:5.3} the
-slice there is a bubble, necessarily $Q_{\sqrt8,0}$ by normalization. By Section~\ref{sec:5.1}
+densities and fields. Continuity gives the identity also at zero. By Section~\ref{sec:5.3} the slice there is a bubble, necessarily $Q_{\sqrt8,0}$ by normalization. By Section~\ref{sec:5.1}
 and \eqref{eq:17} both monotone end limits of $\mathcal F(u(t))$ equal $\mathcal
 F(Q_{\sqrt8,0})$. The energy is constant. Equation \eqref{eq:18} gives vanishing flux
 everywhere, and the evolution equation gives $u_t=0$. This proves the entire assertion of
@@ -1220,7 +1250,7 @@ Knowing the bubble on every fixed peak disk leaves open how much of its logarith
 divergent second moment survives out to the parabolic scale. The proof below uses that
 divergence. The localized excess mass varies by order $\max\sigma_j^2$ in unit similarity time,
 whereas its size will be of order $\max\sigma_j^2|\log\max\sigma_j^2|$. A scalar equation on a
-moving annulus gives the coefficient of the logarithm. This separates the slow change of the
+moving annulus gives the coefficient of the logarithm. The resulting identity separates the slow change of the
 scales from the exterior diffusion that determines \eqref{eq:30}.
 
 \subsection{A first equation for the centers}\label{sec:8.1}
@@ -2012,7 +2042,8 @@ compactly supported. For $n\ge2$ one can realize a regular $n$-gon in the parabo
 equal leading widths.
 \end{theorem}
 
-The continuity assertion is used only here. The issue is upper semicontinuity when a critical
+Continuity will also be used to construct the center and ring in
+Section~\ref{xsec:15}. The issue is upper semicontinuity when a critical
 amount of mass first concentrates. A pure critical atom is itself compatible with two-sided
 compactness. We will use the small excess from \eqref{eq:42} and a fourth moment to retain
 information lost in that limit.
@@ -2231,9 +2262,10 @@ bound from \(L^1\) to \(L^{12/7}\). Now \(K*u\) is bounded in \(L^{12}\)
 by the same fractional integration inequality, so the product is bounded
 in \(L^{3/2}\). This gives the second step. Splitting the kernel at one
 then bounds the field in \(L^\infty\) by the \(L^1\) and \(L^3\) norms
-of \(u\), giving the last step. In each step the time singularity at the
-upper endpoint has exponent \(5/6<1\), and the heat term from the earlier
-strip is bounded by the positive time margin.
+of \(u\), giving the last step. The gradient kernel from $L^p$ to $L^q$ costs
+$(t-s)^{-1/2-1/p+1/q}$. The three singularity exponents are
+$11/12$, $5/6$ and $5/6$, respectively, all below one. The heat term
+from the earlier strip is bounded by the positive time margin.
 
 Section~\ref{sec:2.1} now gives smoothness at positive times by its local
 heat estimates. The contraction identifies the solution for smooth bounded
@@ -2327,6 +2359,137 @@ $-\ell=-\tfrac12\int_{\mathbb S^1}g_P$. This proves \eqref{eq:67} by \eqref{eq:3
 at a simple point $g_P\equiv2$ and $\lambda^2\sim d^4\int_{\mathbb
 S^1}u_*(a+d\omega)\,d\omega/(4\pi)$.
 
+\subsection{Locating a peak to within its own width}\label{sec:16.1}
+
+The same exterior estimate improves the center equation. Let
+$\mathcal J$ denote rotation through $\pi/2$ in each component.
+
+\begin{corollary}
+If $P$ is a local minimum of $G$ or
+$\ker D^2G(P)=\operatorname{span}\{\mathcal JP\}$, then
+\[
+               \xi_j(t)=a+dP_j+o(\lambda_j(t)).
+\]
+This includes every collinear configuration and every regular polygon.
+The conclusion also holds for all the examples constructed
+in Theorems~\ref{thm:4} and~\ref{res:F}. For any such cluster one can
+use the centers $a+dP_j$ and the square roots of the right sides of
+the width equivalents in \eqref{eq:67} in the $L^1$ expansion
+\eqref{eq:1}. These replacement parameters need not be exact
+maximizers or height widths.
+\end{corollary}
+
+\begin{proof}
+First improve the error in \eqref{eq:63} to $O(BL)$ without any
+nondegeneracy assumption. For $R\le r=|y|\le d_0/d$, with $R$ large
+and $d_0$ small, use the preceding unit-circle bound at physical
+scale $rd$ and time $-1/r^2$. It gives
+\[
+ w(y,s)=r^{-2}U_{rd}(y/r,-1/r^2)
+ \le C r^{-2}B(s-2\log r)\le C B(s)r^{-3/2}
+\]
+by \eqref{eq:34}. This part of the field on the cells costs
+$O(B)\int_R^\infty r^{-3/2}\,dr$, and larger radii cost $O(d)$.
+On the fixed disk the density outside the cell plateaus is $O(B)$.
+For the interaction between distinct cutoff densities expand the
+separated kernel to first order in both variables. Both linear terms
+integrate to zero by \eqref{eq:27}, and the quadratic remainder is
+$O(BL)$ by \eqref{eq:39}. All remaining terms were already of this
+order or smaller in \eqref{eq:63}.
+
+Put $\gamma=\sqrt{\ell/(4\pi)}$. By \eqref{eq:31} and
+\eqref{eq:53}(i), $BL=\exp((-2\gamma+o(1))\sqrt s)$.
+Fix $\gamma<\alpha<\beta<2\gamma$. Then
+$\int_s^\infty |f|^2=O(e^{-2\beta\sqrt s})$, using any intermediate
+exponent between $\beta$ and $2\gamma$ before integration.
+We claim the same bound for $H$ of Section~\ref{sec:14.1}.
+
+At a local minimum this follows at once from $G(c)\ge G(P)$.
+Under the kernel hypothesis use the nearest rotation of $P$.
+The displacement is normal to the orbit. Taylor expansion bounds
+the energy difference by the squared distance, and the gradient from
+below by a positive multiple of the distance. This includes the point
+orbit $P=0$. Hence $H'\le-c_0 H+C e^{-2\beta\sqrt s}$ for some $c_0>0$
+by the derivative identity in Section~\ref{sec:14.1}. Compare with
+a large multiple of $e^{-2\beta\sqrt s}$ to prove the claim.
+
+In both cases $|c'|^2\le-2H'$. Cauchy--Schwarz on unit intervals gives
+\[
+ |c(s)-P|\le\sum_{k\ge0}\sqrt{2H(s+k)}
+       =O(e^{-\alpha\sqrt s})=o(\sqrt B).
+\]
+Now use \eqref{eq:40} and $\sigma_j\asymp\sqrt B$.
+Translations and positive dilations act continuously on $L^1$, so
+the stated replacements follow.
+
+For the kernel test, take a collinear tuple on the real axis and put
+$x_j=P_j/2$. The longitudinal and transverse Hessians are $I/2+L$
+and $I/2-L$, where $L$ is the graph Laplacian with weights
+$(x_i-x_j)^{-2}$. On the vector $(x_i^k)_i$, $0\le k<n$, the result
+of applying $L$ is $k/2$ times this vector plus lower powers.
+Indeed the first Taylor term uses $\sum_{j\ne i}(x_i-x_j)^{-1}=x_i/2$,
+and the remaining powers after division sum to a polynomial of degree
+at most $k-2$. The Vandermonde basis thus gives just the rotational
+kernel for $n\ge2$, and no kernel for $n=1$.
+
+For a regular polygon write $P_j=2\sqrt{n-1}\,\zeta^j$ with
+$\zeta=e^{2\pi i/n}$. On a complex displacement $v_j=z\zeta^{(1+k)j}$
+the interaction part of the real Hessian sends $v_j$ to
+$a_k\bar z\zeta^{(1-k)j}$, where for $0\le k<n$
+\[
+ a_k=\frac1{n-1}\sum_{l=1}^{n-1}
+ \frac{1-\zeta^{(k+1)l}}{(1-\zeta^l)^2}
+ =\frac{n-1-k(n-k)}{2(n-1)} .
+\]
+This follows by differentiating the inverse conjugate differences
+in the force. Pairing opposite indices gives $a_0=1/2$, and
+$(n-1)(a_k-a_{k-1})=\sum_{l=1}^{n-1}\zeta^{kl}/(1-\zeta^l)
+=k-(n+1)/2$ for $1\le k<n$ by geometric summation.
+Since $a_{-k}=a_k$ with indices taken modulo $n$, the interaction
+squares to $a_k^2$ on each mode. To cancel $I/2$
+one needs $|a_k|=1/2$. Mode zero contributes just rotation. Otherwise
+$(k-2)(n-k-2)=2$, which forces $n=7$.
+
+The heptagon is a local minimum. We include a short calculation
+in our normalization (compare Schmidt~\cite[Theorem~4]{Schmidt}
+for the vortex problem). Write a nearby tuple as
+$P_j(1+\sum_{k=0}^6 u_k\zeta^{kj})$, rotating to make $u_0$ real.
+For the change of $G$ divided by seven, the quadratic term is
+\[
+ Q(u)=6\sum_k|u_k|^2+\Re\sum_k(6-k(7-k))u_k u_{-k},
+\]
+with indices modulo seven. It is nonnegative with kernel
+$u_3=z,\ u_4=\bar z$, all other entries zero. Write $u$ as this
+kernel vector plus its real orthogonal complement $b$. The expansion is
+\[
+ Q(b)+24 b_0 |z|^2+36\Re(b_1 z^2)+102|z|^4
+                    +o(|b|^2+|z|^4).
+\]
+Indeed put $S_k(X)=1+X+\cdots+X^k$. The relative change of the
+difference between entries $j$ and $j+l$ is
+$\sum_k u_k\zeta^{kj} S_k(\zeta^l)$. Expanding the logarithm and
+summing over $j$ keeps only products with index sum zero modulo
+seven. In degree $q\ge2$ the factor for each ordered product is
+$2(-1)^q/q$ times the real part of that product multiplied by
+$\sum_{l=1}^6\prod S_k(\zeta^l)$. This last sum is seven times
+the sum of coefficients in degrees divisible by seven minus the
+value at one. For index lists $(3,4,0),(3,3,1),(4,4,6),(3,3,4,4)$
+it gives $-6,-18,0,34$, respectively. There is no pure kernel cubic.
+All omitted cubic and quartic terms are of the indicated smaller order.
+Completing squares in $12b_0^2+6|b_1|^2$ leaves
+$(102-12-54)|z|^4=36|z|^4$. Together with the remaining positive
+quadratic terms this controls $|b|^2+|z|^4$, proving local minimality.
+
+Finally, for the cyclic constructions the cell centers themselves
+form a single orbit, possibly with a fixed center, by uniqueness in
+\eqref{eq:27}. Separation and convergence fix the permutation of
+the labels under rotation for all late times. Thus they lie in
+$\operatorname{span}\{P,\mathcal JP\}$. On this plane only the scaling
+direction is normal to the rotation orbit and $D^2G(P)P=P$ by
+homogeneity of the force terms. The same Taylor argument applies on
+this plane, in particular for a center and a regular orbit.
+\end{proof}
+
 \paragraph{Scope.}
 Theorems~\ref{thm:1}, \ref{thm:3} and~\ref{thm:4} describe the whole-plane Newtonian flow up to
 its first singular time. The limiting tuple is unique for a given solution up to the initial
@@ -2405,6 +2568,55 @@ to zero on compacts. Monotone convergence and Cauchy--Schwarz now justify the ch
 proves finite relative entropy on every regular slice under consideration. If $M=0$ there is no
 singularity.
 
+\begin{lemma}[Mass outside finitely many balls]\label{lem:reserve}
+For each fixed integer $N\ge1$ there exist $r_0,\eta_0>0$ such that
+at every sufficiently late time the union of any $N$ balls of radius
+$r_0$ has mass at most $M-\eta_0$.
+\end{lemma}
+\begin{proof}
+The choice $k=1/\tau$ cancels both the signal Laplacian and the mixed
+gradient term. In a fixed heat gauge put $Z=u^{-k}e^{-c}$ and
+$A=\nabla\log u$. Positivity on positive strips follows from the strong
+maximum principle. Direct differentiation gives
+\[
+ Z_t=-k\operatorname{div}(ZA)-k(1+k)Z|A|^2-kuZ.
+\]
+Thus for a nonnegative compactly supported weight $\phi$,
+\[
+ \frac{d}{dt}\int\phi Z\le
+ \int Z\left(\phi_t+\frac{k}{4(1+k)}\frac{|\nabla\phi|^2}{\phi}\right).
+\]
+Use squared cutoffs at zeros of $\phi$.
+
+Here are details at infinity. Fix $0<s<T/2$. On $[s,t_1]$ for each
+$t_1<T$, the drift and its divergence are bounded by heat smoothing
+from an earlier slice (first obtain a bounded gradient, then a
+H\"older density and bounded second signal derivatives). On $|x|\ge1$
+compare $u$ from below with $\epsilon\exp(-|x|^2/(t-s)-C(t-s))$.
+Dividing its image under $\partial_t-\Delta+\nabla c\cdot\nabla+\Delta c$
+by the function gives, with $h=t-s$,
+$-3|x|^2/h^2+4/h-2x\cdot\nabla c/h-C+\Delta c\le0$ for large $C$.
+Take $\epsilon$ small on the unit circle and use decay of the test at
+infinity. Thus on $[(s+T)/2,t_1]$,
+$Z\le C_{t_1}\exp(2k|x|^2/(T-s)+C_{t_1}|x|)$, since $c$ has at most
+linear growth there.
+
+Take $\phi=e^{-P(t)(1+|x|^2)}\chi(x/R)^2$ with a unit cutoff.
+Choose $P(t_0)>2k/(T-s)+1$, $P'=2P^2$, starting so late that $P$
+stays finite through $T$. The Gaussian derivative is absorbed since
+$|\nabla\phi|^2/\phi\le8P^2|x|^2\phi+
+C R^{-2}e^{-P(1+|x|^2)}$. Integrate to $t_1$ and let $R\to\infty$
+at fixed $t_1$. The preceding growth bound removes the cutoff error,
+leaving a bound independent of $t_1$ on $\int_D Z$ for every fixed disk $D$.
+The mean of $c$ on $D$ stays bounded. Indeed a smooth average has
+bounded derivative by the signal equation and \eqref{x:5}, and
+Poincar\'e's inequality bounds its difference from the disk mean.
+Writing bars for these means, Jensen gives
+$\overline u\ge(\overline Z)^{-\tau}e^{-\tau\overline c}\ge c_D>0$.
+Choose $N+1$ fixed disks a positive distance apart. Each small ball
+can meet at most one of them.
+\end{proof}
+
 \section{Entropy and attraction on a single time slice}\label{xsec:3}
 
 The next argument is elliptic. Work on a regular slice with smooth bounded integrable density $v\ge0$.
@@ -2419,16 +2631,19 @@ $(2\pi)^{-1}\log_+(1/|x|)$ by a bounded function, by substitution in the heat in
 \]
 This entropy drop is subadditive by Cauchy--Schwarz. For a density of finite absolute entropy it
 equals the entropy difference across $P_1$ when both terms are defined, in particular for compactly
-supported bounded densities. More generally
+supported bounded densities. On the evolution slices of
+Section~\ref{xsec:2}, where $H(v|w)<\infty$ for the rescaled reference
+density, we also have
 \[
  B(v)=H(v|w)-H(P_1 v|w)+\int v(\log w-P_1\log w)
 \]
-for the scaled reference, with the parenthesis taken before integration. This follows by the
+with the parenthesis taken before integration. This identity follows by the
 truncated chain rule above for heat evolution, or first for positive heat times and then by lower
 semicontinuity and Jensen at time zero. For the latter step $H(P_h v|P_h w)\le H(v|w)$ and
 $|\log(P_h w/w)|=O(\sqrt h)$ uniformly if the log Lipschitz constant is at most one.
+For general slices in \eqref{x:7} only the Fisher integral defining $B$ is used.
 
-\begin{lemma}[Bounded energy difference]\label{slice} Under \eqref{x:7}, if $\sup_x\int_{B_1(x)}v\le 2m_c-\eta$, then
+\begin{lemma}[Bounded energy difference]\label{slice} Under \eqref{x:7}, if $\sup_x\int_{B_1(x)}v\le 2m_c-\eta$ for some $\eta>0$, then
 \begin{equation*}\tag{8}\label{x:8}
                  \left|B(v)-\tfrac12\int v Gv\right|\le C(A,\eta).
 \end{equation*}
@@ -2483,12 +2698,8 @@ $\nabla V=V(K*V)$ and has mass at least $\epsilon$. The local estimates are unif
 of the limit. Bootstrapping gives a bounded smooth positive solution, positivity following by
 integration of the first-order equation. It is a $Q$ of mass $m_c$.
 
-For completeness, $\log V=f$
-solves $-\Delta f=e^f$, with bounded gradient tending to zero at infinity by splitting $K*V$. The
-holomorphic function $f_{zz}-f_z^2/2$ vanishes by averaging on large disks with smooth radial
-weights, integrating the first term by parts. Hence $e^{-f/2}$ is a positive scalar quadratic plus
-an affine function. Substitution gives the asserted bubble. This is the argument of
-Section~\ref{sec:5.3}.
+Indeed these are exactly the hypotheses of the elementary
+classification in Section~\ref{sec:5.3}, which uses only a single slice.
 
 \paragraph{Separation under the mass gap.}
 Under the cap in \eqref{x:8}, select such centers until there are no concentration balls outside
@@ -2497,7 +2708,7 @@ violating sequence for \eqref{x:8}. If there are balls of vanishing radius and m
 apply the selection on a ball of radius $1/100$ about one such ball. Once a center is selected,
 search for such balls at distance at least $1/8$ from all chosen centers, passing to a subsequence
 as needed. Each new center then stays at least $1/10$ from the previous ones. Two with limiting
-distance less than $1$ are impossible by the cap and their exhausted masses on fixed multiples of
+distance less than $2$ are impossible by the cap and their exhausted masses on fixed multiples of
 their scales. The process stops in at most $\lfloor M/m_c\rfloor$ steps. On the complement of the
 $1/8$ disks the mass radius is uniformly positive. Inside a selected disk any failure of
 \begin{equation*}\tag{10}\label{x:10}
@@ -2648,8 +2859,8 @@ The separate limits can depend on the dilation of $Q$. Their combination
  \mathcal F(Q)=\int Q\log Q-\frac1{4\pi}
        \iint Q(x)Q(y)\log\frac1{|x-y|}\,dx\,dy
 \]
-is common to all translated and dilated profiles since $2m_c=m_c^2/(4\pi)$. It is this equality of
-finite parts that will force vanishing action in \eqref{x:24}.
+is common to all translated and dilated profiles since $2m_c=m_c^2/(4\pi)$. This equality of
+finite parts forces vanishing action in \eqref{x:24}.
 
 \section{A uniform bound on each parabolic time interval}\label{xsec:4}
 
@@ -2887,8 +3098,29 @@ assumption, take the maximum number attained on $(-\infty,0)$. The set attaining
 separation. On each component the tuple is constant, hence the component has no interior endpoint by
 continuity. Now \eqref{x:20} forces one stationary atom at zero.
 
-The same scales work at all terminal atoms by finite extraction. This proves Theorem~\ref{res:B}.
-For its last assertion, if all terminal atoms are simple, a fixed sufficiently small ball captures
+The same scales work at all terminal atoms by finite extraction.
+For the density assertion of Theorem~\ref{res:B}, write $b_k$ for the
+sum in \eqref{x:19} centered at $k$. We proved $\sum_{k=i_0}^N b_k\le C N$.
+For a fixed test and compact time interval, the maximum error over the
+finitely many atoms tends to zero along $\{k:b_k\le L\}$ for each
+fixed $L$. Otherwise a violating subsequence there would have the
+stationary limit just proved. Thus the upper density of the exceptional
+indices for any fixed tolerance is at most $C/L$. Let $L\to\infty$.
+
+To get one set $\mathcal K$, enumerate the exceptional sets for a
+countable uniformly dense family in $C_0(\R^2)$ of compactly supported
+tests, intervals $[-n,0]$ and positive rational tolerances. From the
+$j$th exceptional set discard only its tail starting so late that
+this tail occupies at most $2^{-j}$ of every initial segment of
+$\mathbb N$. The union of the discarded tails has density zero by
+summability and the density estimate for each fixed set. On the
+complement, the mass bound extends convergence to every test. Changing
+the scale $2^{-k}$ by a factor $\alpha\in[1/2,1]$ replaces the test
+$\psi$ by $\psi(\cdot/\alpha)$ and time $\theta$ by $\alpha^2\theta$.
+These tests form a compact family in the uniform norm, giving the
+claimed uniformity by finite approximation.
+
+If all terminal atoms are simple, a fixed sufficiently small ball captures
 strictly less than $16\pi$ uniformly by tightness, narrow convergence and the ball criterion for
 atoms. Under \eqref{x:2} we have proved without extraction
 \begin{equation*}\tag{23}\label{x:23}
@@ -3005,10 +3237,15 @@ by tightness, regular convergence away from the atoms, and exhaustion. Explicitl
 compact sets avoiding the atoms carrying all but $\delta$ of the remainder, then profile disks
 carrying all but $\delta$ of the atomic masses. The unaccounted integrals of the nonnegative
 densities and approximations are $O(\delta)$. Let $\delta$ decrease. This proves \eqref{x:3} and
-Theorem~\ref{res:A}.
+the forward implication of Theorem~\ref{res:A}. Conversely, \eqref{x:3}
+gives narrow convergence with distinct simple atoms. The small-ball
+criterion at the end of Section~\ref{xsec:5.2} gives \eqref{x:2}.
+For $M\le16\pi$ Lemma~\ref{lem:reserve} with $N=1$ gives
+\eqref{x:2} even at equality. Since $\int u_*>0$, the mass identity
+in \eqref{x:3} then allows only one peak.
 
 If there is only one terminal atom, the selected maximum is global for all sufficiently late times.
-A competitor at bounded distance in $d$ units is covered by the same argument on an enlarged disk.
+A competitor at bounded distance in $d$ units is covered by the preceding argument on an enlarged disk.
 For centers $x_i$ with $|x_i-a|/d_i\to\infty$, the mass of $B_{2d_i}(x_i)$ is uniformly small on
 $[t_i-d_i^2,t_i]$. Indeed a fixed large disk in parabolic units already contains the atomic mass up
 to an arbitrarily small error, uniformly on that time strip by \eqref{x:23}. Compact regular regions
@@ -3038,11 +3275,16 @@ velocity on every compact negative strip for at least one $j$, since $\sum|P_j|^
 $n>1$. Such a limit on every scale would force the signal action per dyadic interval to tend to
 infinity, contrary to \eqref{x:19}.
 
+For fixed $\tau$, Mizoguchi~\cite{Miz} proves finite-time blow-up for
+radial data of sufficiently large mass under her hypotheses. At
+$\tau=1$, Hosono~\cite[Theorem~1.1]{Hosono} proves global existence
+at $M=8\pi$ for nonnegative integrable initial data with initial
+signal gradient in $L^2$.
 The mass condition $M>8\pi$ cannot force finite lifespan for general $\tau$. For example Biler,
-Corrias and Dolbeault~\cite[Theorem~1]{BCD} gives positive forward self-similar solutions of
+Corrias and Dolbeault~\cite[Theorem~1]{BCD} give positive, radially symmetric forward self-similar solutions of
 arbitrary prescribed mass for sufficiently large $\tau$. Translate time by one to obtain regular
 initial data in \eqref{x:1}. The fast decay and the radial profile equation give a square-integrable
-signal gradient. Biler, Guerra and Karch~\cite[Theorem~1]{BGK} also treats large relaxation time
+signal gradient. Biler, Guerra and Karch~\cite[Theorem~1]{BGK} also treat large relaxation time
 with zero initial signal. Neither example is a counterexample at a finite singular time.
 
 \subsection{Failure of an instantaneous bound without the gap}\label{xsec:7.1}
@@ -3546,7 +3788,9 @@ For the upper bound on $\Gamma_n$, polynomial division writes the integrand of $
 The last term is positive, and the first two together are negative below $b$. Hence
 $I>(2n-1)!-4b^n(n-1)!$. The ratio $B_n=b^n(n-1)!/(2n-1)!$ tends to zero since
 $B_{n+1}/B_n=\frac{n}{2(2n+1)}(n/(n-1))^n$ tends to $e/4$. Squeezing in \eqref{x:35} proves the
-asymptotic in Theorem~\ref{res:D}. In particular $\Gamma_n$ tends to zero exponentially by Stirling.
+asymptotic in Theorem~\ref{res:D}, with relative error
+$O((e/4)^n)$ since $B_n=O((e/4)^n)$ by Stirling.
+In particular $\Gamma_n$ tends to zero exponentially.
 
 We now give explicit margins for comparison with the two-pole lower bound. For $n\ge5$ put
 $A_n=e^b(2n-1)!/(n^3 b^{2b})$. We have $A_n(1-4B_n)>151/100$. Check $5\le n\le8$ directly using
@@ -3558,14 +3802,21 @@ $e>27/10$. For $n\ge8$ the ratio of consecutive $A_n$ is
 \]
 Also $B_{n+1}/B_n<1$ there by $(1+1/(n-1))^{n-1}<e<11/4$. For $n=4$ integration from $b$ of the
 polynomial part gives $e^b I>74754$ against $151 n^3 b^{2b}/100=70450.56$. For $n=3$ that part gives
-552. Add the lower bound
+552. For the remaining integral set
+$F(t)=(7-64/(t^3+8))/t$. This function is concave on $[2,4]$:
+the sign of $F''$ is that of $7q^3-472q^2+320q-512$, $q=t^3$,
+and the convex function $7q+320/q$ is below $472$ at both endpoints
+of $[8,64]$. At $t=2,5/2,3,4$ respectively, $F$ is at least
+$3/2,17/10,17/10,3/2$. Interpolate these lower bounds linearly.
+For $t\ge4$ use $F(t)\ge55/(9t)$ and Jensen's inequality under
+the shifted exponential law. With $a=e^{-1/2}<61/100$ this gives
 \[
- 64\sum_{j=0}^{111}
- \frac{7-64/((2+j/16)^3+8)}{2+(j+1)/16}
- \big(e^{-j/16}-e^{-(j+1)/16}\big)
+ \int_2^\infty e^{2-t} F(t)\,dt\ge
+ \frac{19}{10}-\frac25 a-\frac15 a^2-\frac7{90}a^4
+ >\frac{157}{100}.
 \]
-for the remaining integral multiplied by $e^b$, using monotonicity of the two factors separately.
-The rational check in the companion gives more than $151\cdot432/100$ in total. Therefore $I\sum
+Thus $e^b I>552+64\cdot157/100>151\cdot432/100$.
+Therefore $I\sum
 a_j>151/100$ throughout $n\ge3$.
 
 A noncollinear triple is equilateral. To see this, form the graph Laplacian with weights
@@ -3582,7 +3833,7 @@ Use $t/(t^2+9)\le1/6$ throughout and $\le4/25$ from 4 onwards. This gives $e^3 I
 again $I\sum a_j>151/100$. Consequently every triple and every regular polygon with at least three
 vertices has
 \begin{equation*}\tag{36}\label{x:36}
-               \Gamma\ <\ 50/151\ <\ 0.332359366\ <\ \Gamma_{\rm pair}.
+               \Gamma\ <\ 50/151\ <\ 0.332416732\ <\ \Gamma_{\rm pair}.
 \end{equation*}
 The construction in Section~\ref{xsec:15} realizes the collinear case.
 
@@ -3642,8 +3893,8 @@ by rapid decay of the Fourier transform and the linear norm bound in frequency. 
 
 \subsection{Certified bounds from explicit trials}\label{xsec:13.1}
 
-The companion constructs rational trials of weighted degrees at most 22 for $P$ and 24 for $R$. A
-decimal solve proposes coefficients, rounded to multiples of $10^{-60}$. The equality of the
+The companion constructs rational trials of weighted degrees at most 38 for $P$ and 40 for $R$. A
+decimal solve proposes coefficients, rounded to multiples of $10^{-82}$. The equality of the
 proposed trials to exact minimizers is unnecessary. The second pass expands the two squared norms
 directly in integer polynomial arithmetic. The following identities specify that pass. Write
 $w=t^2-1+d$, $A=xy$, $p=P_u-P$, $q=P_d$. With
@@ -3666,15 +3917,16 @@ cases have $r=m+2k+1\ge0$. Thus putting $v=t+1$ reduces the radial integrals to 
 $v^l$ against $\operatorname{sgn}(t-1)e^{-t}dt$, $l\ge-3$. For $l\ge0$ integrate monomials by parts
 at 1. For $l=-1$ use
 \[
- S=e\left(6\log2+\sum_{j=1}^{1100}
-       \frac{(-1)^j(256^j-2\cdot2^j+1)}{j\,j!}\right)+\varepsilon ,
- \qquad |\varepsilon|\le e\,\frac{256^{1101}}{1101\cdot1101!}+e^{-255}.
+ S=e\left(7\log2+\sum_{j=1}^{2100}
+       \frac{(-1)^j(512^j-2\cdot2^j+1)}{j\,j!}\right)+\varepsilon ,
+ \qquad |\varepsilon|\le e\,\frac{512^{2101}}{2101\cdot2101!}+e^{-511}.
 \]
-This is Taylor integration on $1\le v\le256$ with sign change at 2. The moments for $-2,-3$ are
+This is Taylor integration on $1\le v\le512$ with sign change at 2.
+The logarithmic term is $\log512-2\log2=7\log2$. The moments for $-2,-3$ are
 $e^{-1}-1-S$ and $(e^{-1}-2-2(e^{-1}-1-S))/4$.
 
 The script bounds $\log2$ by its
-$\operatorname{arctanh}(1/3)$ series and $e$ by its factorial series. In units of $10^{-100}$ the
+$\operatorname{arctanh}(1/3)$ series and $e$ by its factorial series. In units of $10^{-150}$ the
 negative base moments have error below 10 and the nonnegative ones below $16l!$ by binomial
 expansion. Indeed the reciprocal of $e$ used in that expansion differs by at most one unit, since
 the factorial tail changes the scaled reciprocal by less than one unit and the approximation is
@@ -3682,13 +3934,15 @@ rounded down. The sum of the absolute reciprocal coefficients is at most $2e^2l!
 the two factorial series. Translating $(v-2)^r$ costs at most $3^r$ in absolute coefficient sum.
 Hence $100\cdot 3^r r!$ units suffice for either negative angular moment, including the numerator
 $v^2-2v+2$. The program charges this error for each term after collection with its absolute integer
-coefficient. The two rational trials give the outward-rounded enclosure
+coefficient. It checks $0\le r\le90$, an absolute error below $10^{-155}$
+before rounding $S$, and the unit enclosure of the scaled reciprocal of
+$e$. Thus the decimal solve need only produce admissible trial coefficients. The two rational trials give the outward-rounded enclosure
 \begin{equation*}\tag{38}\label{x:38}
-                 0.332359366 < \Gamma_{\rm pair} < 0.332448777 < 1/3 .
+                 0.332416732 < \Gamma_{\rm pair} < 0.332444512 < 1/3 .
 \end{equation*}
 These are certified trial bounds. The lower endpoint comes from the reciprocal energy of one dual
-current and the upper endpoint from one primal potential. Optimality at the two fixed degrees, that is, equality with $4/V(24)$ and $U(22)$ respectively,
-is not asserted. The interval has width $0.000089411$. The nine displayed decimal places
+current and the upper endpoint from one primal potential. Optimality at the two fixed degrees, that is, equality with $4/V(40)$ and $U(38)$ respectively,
+is not asserted. The interval has width $0.000027780$. The nine displayed decimal places
 specify its endpoints, and \eqref{x:37} gives no rate of convergence in degree.
 
 In the normalization of Appendix~\ref{sec:pair} the finite part is $A_{\rm reg}=(3/16-\Gamma_{\rm
@@ -3699,7 +3953,8 @@ of the collision.
 
 \section{Cyclic symmetry and the radial Neumann disk}\label{xsec:14}
 
-We prove Theorem~\ref{res:E}. The plane proof uses only the orbit size and the strict budget. On a
+We prove Theorem~\ref{res:E}. The plane proof uses the orbit size and a positive amount of mass
+outside any prescribed finite number of small balls. On a
 disk we give two arguments. The first is an alternative proof of the mass equality of Hongyun Peng
 and Lingda Xu~\cite[Theorem~1.1 and Propositions~3.1 and~3.3]{PX}. The second localizes the full
 energy argument for arbitrary $\tau>0$.
@@ -3718,7 +3973,11 @@ non-quantization result has a different flux.
 
 Center all spatial units for \eqref{x:8} at the rotation center. A selected bubble with
 $|b_i|/\lambda_i\to\infty$ has $k$ disjoint rotated copies. On fixed multiples of their scales these
-would give at least $k m_c$ mass on letting the multiple increase. Thus every selected bubble has
+would give at least $k m_c$ mass on letting the multiple increase.
+This contradicts Lemma~\ref{lem:reserve} with $N=k$, even at equality:
+the radii in physical units tend to zero. We use the slice estimate
+only for rescalings of this solution, with physical unit at most one.
+Thus every selected bubble has
 $|b_i|=O(\lambda_i)$. There can be only one, since a second one at unbounded relative distance would
 have its distance from zero large compared with its scale, and concentration at bounded distance in
 units of the first profile is excluded by its strong local convergence. More explicitly in the proof
@@ -3727,10 +3986,12 @@ same contradiction excludes any vanishing mass radii outside the fixed disk arou
 point. Thus \eqref{x:8}, \eqref{x:12} and \eqref{x:17} hold without \eqref{x:2}. Formula
 \eqref{x:12} also gives simplicity at every bounded-action slice in this symmetry class. For
 finite-time parabolic limits about a point different from zero one can use the disjoint rotated
-balls to see that each small physical ball there has mass $\le M/k<m_c$, excluding an atom by
+balls to see that each small physical ball there has mass $\le (M-\eta_0)/k<m_c$ by
+Lemma~\ref{lem:reserve}, excluding an atom by
 Section~\ref{xsec:5}. Sections~\ref{xsec:5}--\ref{xsec:6} now apply at zero with the symmetry
 version of the slice lemma. The unique maximizer over the centered parabolic disk is fixed by rotation. Since there is just one atom, the comparison at the end of Section~\ref{xsec:6} makes it
-the unique global maximum. For radial data take an integer $k>M/m_c$.
+the unique global maximum. For radial data take an integer $k>M/m_c$. In that strict range
+only the total mass bound is needed in the slice argument.
 
 \subsection{An alternative proof of the disk mass equality by transport}\label{xsec:14.2}
 
@@ -3739,8 +4000,9 @@ multiples of the parabolic radius using a logarithmic test of the radial deficit
 scales at which the remaining travel to the terminal slice is controlled. Both proofs use Mao, Liu
 and Li~\cite[Proposition~1.1 and Lemma~3.4]{MLL}.
 
-Use the isolated collapse trace with $m\ge8\pi$ and the origin as the sole singular point, as in
-Nagai, Senba and Suzuki~\cite[Theorems~1 and~3]{NSS}. The trace is part of the question
+Use the isolated collapse trace with $m\ge8\pi$ and the origin as the sole singular point.
+Nagai, Senba and Suzuki~\cite[Theorems~1 and~3]{NSS} give this on the unit disk,
+as specified in their definition~(iii). The trace is part of the question
 in~\cite{AIM}. One can also obtain the trace and the lower bound directly here. The integrated
 action estimate below gives the trace by \eqref{x:18} on the disk. The collar argument in
 Section~\ref{xsec:14.3} excludes any singular radius away from zero. The origin must carry an atom
@@ -3748,15 +4010,60 @@ by local regularity. On the selected slices below, \eqref{x:9} and the extractio
 Section~\ref{xsec:3.1}, applied to the localized fields of Section~\ref{xsec:14.3}, give at least
 one mass $m_c$ there. For this extraction only the action bound is needed.
 
-Put $F=\int(u\log u-uc+(|\nabla c|^2+c^2)/2)$. Restart on a positive regular slice. Both components
-are then strictly positive, even for zero initial signal, by the maximum principle. The regularity
-and Neumann hypotheses of~\cite[(1.10)]{MLL} hold. Here $D$ is the disk integral in \eqref{x:4} with
-$\tau=1$, $c_t=\Delta c-c+u$, and $F'=-D$. The cited inequalities (1.11) and (3.12) give
+Put $F=\int(u\log u-uc+(|\nabla c|^2+c^2)/2)$, so that $F'=-D$ with
+$D$ from \eqref{x:4} on the disk. Restart on a positive regular slice.
+Both components are then strictly positive by the maximum principle.
+Thus the smoothness, positivity, radial and Neumann hypotheses in
+\cite[(1.10)]{MLL} hold. Their inequalities (1.11) and (3.12) give
 \begin{equation*}\tag{40}\label{x:40}
  -F\le C(1+\log(1+D)),\qquad
            \int_{B_r}u\le 8\pi+Cr(1+\sqrt D).
 \end{equation*}
-The constants may depend on the fixed mass and the disk. For $A=F(t_0)-F$ one has $A'=D$ and
+The constants can depend on the mass and disk. We include a derivation
+to make the dependence on these estimates explicit.
+
+Write $m(r)=\int_{B_r}u$, $g=c_t+c$ and $J=\nabla u-u\nabla c$.
+Since $(1-\Delta_N)c=u-c_t$, we have $\|g\|_2\le CM+2\sqrt D$.
+Indeed the Neumann resolvent is an $L^2$ contraction, and its
+$L^1\to L^2$ bound follows by integrating
+$\|P_h^{\rm Neu}\|_{1\to2}\le C(1+h^{-1/2})$ against $e^{-h}\,dh$.
+Integrate $2\pi r c_r=-m(r)+\int_{B_r}g$ against the density to obtain
+\[
+ \int_{B_r} x\cdot J
+ =2\pi r^2 u(r)-2m(r)+\frac{m(r)^2}{4\pi}
+       -\frac1{2\pi}\int_{B_r}u(x)\int_{B_{|x|}}g .
+\]
+The left side costs at most $r\sqrt{MD}$ and the last term costs
+$C M r\|g\|_2$. Dropping the nonnegative boundary term proves the
+second estimate when $m(r)\ge m_c$.
+
+For the first estimate subtract the spatial mean from $u$ in the
+pairing with $c$. Integrating by parts in radius and completing the
+square against $\frac12\int|\nabla c|^2$ gives
+\[
+ F\ge\int u\log u-\frac1{4\pi}\int_0^{R_0}m(r)^2\frac{dr}{r}-C .
+\]
+Indeed the primitive for the mean-zero part is $m(r)-Mr^2/R_0^2$,
+and the mean pairing is controlled by $\frac12\int c^2+C$.
+Let $u_0$ be the restriction of this slice to the innermost mass
+$M_0=\min(M,m_c)$. Its mass function is $m_0=\min(m,m_c)$.
+In $s=\log(R_0/r)$ put $p(s)=2\pi r^2u_0(r)$ and
+$Q(s)=\int_s^\infty p=m_0(r)$. The change of variables gives
+\[
+ \int u_0\log u_0-\frac1{4\pi}\int_0^\infty Q^2
+ =\int_0^\infty p\log p+2\int_0^\infty Q(1-Q/m_c)
+       -M_0\log(2\pi R_0^2).
+\]
+The middle term dominates $M_0^{-1}\iint p(s)p(t)|s-t|\,ds\,dt$
+by Fubini. For each $t$, comparison of $p/M_0$ with the probability
+density $e^{-|s-t|}/2$ on the line gives
+$\int p\log p+\int p(s)|s-t|\,ds\ge M_0\log(M_0/2)$.
+Average in $p(t)\,dt/M_0$. The discarded entropy is bounded below
+on the finite disk. Finally $m^2-m_0^2\le
+2M\min\{M,Cr(1+\sqrt D)\}$, whose integral in $dr/r$ is
+$O(1+\log(1+D))$. This proves \eqref{x:40}.
+
+For $A=F(t_0)-F$ one has $A'=D$ and
 $1+A'\ge c\exp(A/C)$. Integrating the derivative of $\exp(-(A+t)/C)$ forward as in
 Section~\ref{xsec:4} yields \eqref{x:4}. Select $d_i=2^{-k_i}$ by \eqref{x:19}. The scaled action on
 $[-2,-1]$ is bounded. In the original disk variables, for every integer $l\ge0$,
@@ -3823,8 +4130,10 @@ its value and gradient are bounded, and all derivatives of both functions are bo
 annuli. Indeed localize the signal heat formula first with a slightly wider cutoff. The derivative
 of the cutoff times $\nabla c$ can be placed in divergence form, leaving separated terms estimated
 by the $L^1$ norm. Bounded local $u$ then gives a H\"older gradient. Iterate the equations. On every
-such annulus the density also has a positive lower bound on a late strip by transport of a positive
-bump and compactness.
+such annulus the density has a positive lower bound on a late strip.
+Indeed, on each of finitely many regular disks compare with a small
+multiple of the bump in \eqref{eq:7} times a decaying exponential, using
+the bounds for $\nabla c$ and $\Delta c$ there.
 
 In the center take a fixed smooth radial cutoff $\chi$, one on a smaller disk
 and zero outside a strictly interior disk. For $\chi c$ on the plane the signal heat formula with
@@ -4002,7 +4311,131 @@ Indeed the polynomial part is negative on $(0,b)$. Check $7\le m\le12$ directly.
 \[
  \frac1e\frac{(2m+2)(2m+3)}{(m+2)^2}\left(\frac m{m+1}\right)^3>1 .
 \]
-The ratio of $B_m$ is $(1+1/(m+1))^m(m+2)^2/((2m+2)(2m+3))<1$. This proves the rate assertion in Theorem~\ref{res:F}.
+The ratio of $B_m$ is $(1+1/(m+1))^m(m+2)^2/((2m+2)(2m+3))<1$. This completes the strict comparison in Theorem~\ref{res:D}.
+
+\paragraph{The effect of moving one vertex to the center.}
+We prove the two asymptotics in Theorem~\ref{res:F}. They concern
+different quantities: the total capacity and the values of its
+minimizing potential. Write $B=b^m$, $D=(2m+1)!$ and denote the
+individual weights at the center and a vertex by
+\[
+ a_0=B^{-2},\qquad a_1=e^b/(m^4 B^2),\qquad S=a_0+m a_1 .
+\]
+Normalize the positive minimizing potential $H$ in \eqref{x:33} to have
+value one at every vertex, by cyclic symmetry, and write $h$ for its
+central value. Its energy is $E=8\pi\Gamma_m^\circ(a_0h^2+m a_1)$.
+
+Use two currents, each of total flux $2\pi$, based respectively at
+the center and on the orbit:
+\[
+ J_0=\nabla\log|z|,\qquad
+ J_1=m^{-1}\nabla\log|z^m-\sqrt B|.
+\]
+Their costs $U_i=\pi^{-1}\int\rho^{-1}|J_i|^2$ are
+\[
+ U_0=D+4B(m+1)!+B^2,\qquad U_1=D+B(m+1)! .
+\]
+Indeed the angular means before the Gaussian factor are
+$t(t^{2m}+4Bt^m+B^2)$ and $t^{m+1}(t^m+B)$. Pairing with
+$\nabla H$ gives $-2\pi h$ and $-2\pi$ by the circle fluxes.
+Cauchy--Schwarz therefore gives $4\pi h^2\le U_0 E$ and
+$4\pi\le U_1 E$. Together with \eqref{x:34} this yields
+\[
+ \frac1{2(a_0 U_0+m a_1 U_1)}\le\Gamma_m^\circ\le\frac1{2 S I}.
+\]
+Write $\gamma=\Gamma_m^\circ$ and $\epsilon_m=(e/4)^m$. By Stirling,
+\[
+ U_1/D=1+O(\epsilon_m),\qquad a_0 U_0=1+O(e^{-m/2}),\qquad
+ (SD)^{-1}\asymp m^{3/2}\epsilon_m .
+\]
+Indeed $D/B^2=O(m^{3/2}(4/e^2)^m)$ and $(m+1)!/B=O(m^{3/2}e^{-m})$.
+The polynomial part of the radial trial gives $I\ge D-4B(m+1)!$.
+Since $a_0/S=O(m^3 e^{-m})$, the bounds give $\gamma\sim1/(2SD)$.
+Also $E=O(1/D)$ by absorbing $2\gamma a_0 U_0 E$ into the left
+side of the energy identity using the bound on $h^2$.
+
+To determine the first correction to the width ratio we need the
+potential on an inner circle to accuracy $o(\gamma)$. We first relate
+its oscillation and its distance from one to the fraction $\delta$ of
+the energy in the band $\big||z|-\sqrt b\big|\le2/\sqrt b$.
+There $\rho\ge c e^b/(b^2 B^2)$, so
+\[
+ \int_{\rm band}|\nabla H|^2\le C\delta E b^2 B^2 e^{-b}
+                 =O(\delta\gamma/m).
+\]
+We pin the potential by one vertex $p=\sqrt b$.
+For $|z-p|\le1/\sqrt b$ the mean value bound on $z^m-p^m$
+gives $\rho\ge c a_1|z-p|^{-4}$ with an absolute $c>0$.
+Along each ray from $p$, Cauchy--Schwarz with radial weight $r^{-3}$
+bounds $|H(p+r\omega)-1|^2$ by
+$C r^4 a_1^{-1}\int_0^r \rho |\nabla H|^2 t\,dt$ on that ray.
+The mean square over this disk is therefore
+$O(\delta E/(b^2 a_1))=O(\delta\gamma/m)$.
+On circles of radius $R=\sqrt b-s/\sqrt b$, $1/4<s<1/2$,
+the arcs $|\arg z|<1/(4b)$ lie in the disk and together occupy
+a fixed fraction of its area. Averaging in $s$ thus gives one circle
+on which the arc mean square is $O(\delta\gamma/m)$ and
+$\int |\partial_\theta H|^2\,d\theta=O(\delta\gamma)$,
+the latter by $|dR|/R\asymp ds/b$. Consequently on this circle
+\[
+                H=1+O(\sqrt{\delta\gamma}).
+\]
+
+Let $l,u$ be its minimum and maximum. For a Lipschitz test $w$
+vanishing on and outside this circle, with $w-w(0)=O(r^3)$ and
+$|\nabla w|=O(r^2)$ near the center, Green's formula gives
+\[
+ \int\rho\nabla H\cdot\nabla w=8\pi\gamma a_0 h\,w(0)
+\]
+by \eqref{x:32} and the eigenvector equation. These bounds hold for
+the truncations below by the pole estimates in Section~\ref{xsec:11}.
+Testing with $(l-H)_+$ inside the circle gives $H\ge l$ there.
+If $h>u$, test with $w=(H-u)_+$ inside, extended by zero.
+Pairing this test also with $J_0$ yields
+\[
+ 4\pi(h-u)^2\le U_0\int\rho|\nabla w|^2
+       =8\pi U_0\gamma a_0 h(h-u).
+\]
+In particular $h=O(1)$ already with $\delta\le1$.
+
+Now $E\ge4\pi/U_1$ and the radial upper bound gives
+$E\le 4\pi(1+O(a_0/S))/I$. Thus
+\[
+ E=\frac{4\pi}D(1+O(\epsilon_m)),\qquad
+ \gamma=\frac{m^3(m+1)^{2m}e^{-(m+1)}}{2(2m+1)!}
+               (1+O(\epsilon_m)).
+\]
+Dividing by the regular polygon estimate in Section~\ref{xsec:12}
+gives $(1+1/m)^{2m-3}e^{-1}(1+O(\epsilon_m))$ for the first ratio
+in Theorem~\ref{res:F}. Expansion gives the stated correction.
+
+The near equality for $J_1$ controls the band energy. Indeed,
+\[
+ \int \rho\left|\nabla H+\frac{2J_1}{U_1\rho}\right|^2
+       =E-\frac{4\pi}{U_1}=O(\epsilon_m E).
+\]
+On the band $t=b+O(1)$, so the angular mean computed above gives
+$\int_{\rm band}\rho^{-1}|J_1|^2=O(b B^2 e^{-b})=O(D\epsilon_m)$.
+Hence $\delta=O(\epsilon_m)$ and both $l,u$ are
+$1+O(\gamma m^{-3/4})$.
+
+For the reverse bound on $h$, take the radial function
+\[
+ W(t)=\frac{\int_t^{b/2}s e^{-s}\,ds}{\int_0^{b/2}s e^{-s}\,ds}
+ \quad(0\le t\le b/2),\qquad W(t)=0\quad(t>b/2).
+\]
+There $|z^m|/\sqrt B\le2^{-m/2}$ on its support. Thus its energy is
+$4\pi a_0(1+O(2^{-m/2}+be^{-b/2}))$ by radial integration.
+For $\eta>0$ use $w=W^2/(H-l+\eta)$ inside the circle.
+It satisfies the test conditions since $W-1=O(|z|^4)$ at zero.
+Completing the square gives $\nabla H\cdot\nabla w\le|\nabla W|^2$.
+Letting $\eta\downarrow0$ and combining with the upper bound yields
+\[
+ l+2\gamma h(1+O(2^{-m/2}+be^{-b/2}))\le h
+       \le u+2\gamma h\,a_0U_0 .
+\]
+Thus $h=1+2\gamma+O(\gamma m^{-3/4})$. Since
+$v_0/v_1=a_0 h/a_1$, this proves the second assertion.
 
 \subsection{All four-point equilibria}\label{xsec:15.2}
 
@@ -4011,7 +4444,53 @@ point-vortex relative equilibria after changing angular speed. Hampton, Roberts 
 Santoprete~\cite[Table~1, equal strengths]{HRS} give just the square, triangle with center and
 collinear shape, up to labels and similarities. See also Kim~\cite[Theorem~1.4]{Kim} for the three
 shapes. We fix all scales directly by the point equations. The first two shapes were covered above.
-For the last the monic polynomial satisfies $f''-zf'+4f=0$ and is
+
+Here is a direct verification of the classification. In the noncollinear
+case the graph Laplacian $L$ of Section~\ref{xsec:12} has the two
+coordinate vectors as independent $1/2$-eigenvectors. Writing
+$d_{ij}=|p_i-p_j|$, we have $\sum_{i<j}d_{ij}^2=48$ by inertia.
+Hence $\operatorname{tr} L=2\sum_{i<j}d_{ij}^{-2}>3/2$ by
+Cauchy--Schwarz, since four planar points cannot be equidistant.
+The remaining direction therefore gives
+\[
+ L=\tfrac12(I_4-\mathbf1\mathbf1^T/4)+cc^T/8,\qquad
+ \sum c_i=0,\qquad\sum c_i p_i=0 .
+\]
+In particular $d_{ij}^2=8/(1-c_ic_j)$ for $i\ne j$.
+The sum $\sum_k c_k d_{ik}^2$ is independent of $i$. Subtract its
+values at $i,j$ to get, whenever $c_i\ne c_j$,
+\[
+ \frac1{1-c_ic_j}
+ =\sum_{k\ne i,j}\frac{c_k^2}{(1-c_ic_k)(1-c_jc_k)} .
+\]
+If the entries split into two nonnegative and two nonpositive ones,
+the two entries of each pair coincide. Otherwise choose the unequal
+pair and change all signs if necessary so $c_i,c_j\ge0$. The right
+side is strictly less than $\sum_{k\ne i,j}|c_k|/(c_i+c_j)=1$,
+whereas the left side is at least one. Equal pairs give a square:
+the two pairs have the same midpoint, equal lengths and equal cross
+distances.
+
+In the other case, reversing signs if necessary, take three positive
+entries and one negative.
+The positives cannot be $x>y>z$: for the pair $(x,y)$ the left
+side is larger than for $(y,z)$, while both summands on the right
+are smaller. Write $c=(a,a,ka,-(k+2)a)$ with $a,k>0$ and $A=a^2$.
+With $q_i=p_i-p_4$ we have $q_1+q_2=-kq_3$. Taking the squared
+norm and then computing $|q_1-q_3|^2$ using $|q_1|=|q_2|$ gives
+\[
+ \begin{aligned}
+ \frac4{1+(k+2)A}&=\frac{k^2}{1+k(k+2)A}+\frac1{1-A},\\
+ \frac1{1-kA}-\frac1{1+(k+2)A}&=\frac{1+k}{1+k(k+2)A}.
+ \end{aligned}
+\]
+The second equation yields $3k(k+2)A^2=1$. Substitution in the first
+gives $(k-1)[k+1+(k-3)(k+2)A]=0$. If the bracket vanishes, squaring
+and eliminating $A^2$ gives $(k-1)(k+3)^2=0$. Thus $k=1$, yielding
+the equilateral triangle with center.
+
+In the collinear case rotate the line to the real axis. The monic
+polynomial satisfies $f''-zf'+4f=0$ and is
 \[
       f=z^4-6z^2+3=(z^2-b)(z^2-c),\qquad b=3+\sqrt6,\quad c=3-\sqrt6.
 \]
@@ -4077,8 +4556,8 @@ outer radius alone gives no reverse inequality for the eigenvalue.
 \section{The logarithmic constant for a pair}\label{sec:pair}
 
 For a single core the square of the logarithmic constant in \eqref{eq:31}
-is \(1/2\). Here we show directly that the corresponding number for two
-cores is strictly smaller. We first use only the elliptic problem and its
+is \(1/2\). We give a direct proof that the corresponding
+number for two cores is strictly smaller. We first use only the elliptic problem and its
 fluxes. The comparison with the regular part of the two-pole solution comes
 after the bounds. This gives a direct comparison independent of the
 higher degree trials used for the narrower enclosure \eqref{x:38}.
@@ -4236,14 +4715,28 @@ in the expansion
        +\frac{3+4\cos2\theta+\cos4\theta}{128}+A+o(1),
  \qquad a(\theta)=\frac{2+\cos2\theta}{8}.
 \]
-Only the mean of the term of order one is needed. In fact we can compute
-this mean from \eqref{eq:mean} without any high-order expansion of the
-solution. The weight has
+We justify the angular expansion as well as its mean. First,
+$h-1=O(r^4)$: compare both signs with $C r^4(1-Kr^2)+\varepsilon$
+as in the proof of \eqref{eq:pairenergy}. The leading radial operator
+$\partial_{rr}-3r^{-1}\partial_r$ annihilates $r^4$ and sends
+$r^6$ to $12r^4$, while the remaining drift is $O(r)$.
+Choose $K$ large, then the disk small. On writing $t=\log r$,
+the bounded function $r^{-4}(h-1)$ has translates as $t\to-\infty$
+precompact on compact subcylinders by elliptic interior estimates.
+Each limit $H$ satisfies $H_{tt}+4H_t+H_{\theta\theta}=0$ on the
+whole cylinder. Each nonzero Fourier mode has characteristic roots
+$-2\pm\sqrt{4+j^2}$ of opposite signs and hence vanishes. The bounded
+zero mode is constant. Thus the angular oscillation tends to zero.
+Expansion of
+$r^4\rho=e^{r\cos\theta+r^2/4}|1+(r/4)e^{i\theta}|^{-4}$
+now gives the nonconstant terms displayed above, with an $o(1)$
+error after subtracting the circular mean. To determine the mean,
+the weight has
 \[
  \log(r^4\rho)=r\cos\theta+r^2/4
               -4\log|1+(r/4)e^{i\theta}|=a(\theta)r^2+O(r^3).
 \]
-Since \(h-1=O(r^3)\), this gives
+Since \(h-1=O(r^4)\), this gives
 \(\Omega=r^{-4}+a(\theta)r^{-2}+O(r^{-1})\). Also
 \(b=\partial_r\log(r^4\rho)\), whence
 \[
@@ -4387,6 +4880,10 @@ J. Nonlinear Sci. \textbf{24} (2014), no.~1, 39--92.
 F.~Heihoff and M.~Winkler,
 \emph{Refined temporal asymptotics near blow-up points in the planar Keller--Segel system}, \arxiv{2604.13300} (2026).
 
+\bibitem{Hosono}
+T.~Hosono, \emph{Global existence for the fully parabolic Keller--Segel
+system with critical mass on the plane}, \arxiv{2602.03768} (2026).
+
 \bibitem{Kim}
 W.~Kim, \emph{Classification of stationary configurations of four identical point vortices}, \arxiv{2609.15090} (2026).
 
@@ -4405,6 +4902,11 @@ of chemotaxis}}, J. Math. Anal. Appl. \textbf{549} (2025), no.~2, 129487.
 \bibitem{MLL}
 X.~Mao, M.~Liu and Y.~Li, \emph{Logarithmic energy--dissipation estimates for radial chemotaxis systems in critical dimensions}, \arxiv{2611.37285} (2026).
 
+\bibitem{Miz}
+N.~Mizoguchi,
+\href{https://doi.org/10.1016/j.matpur.2019.10.004}{\emph{Finite-time blowup in Cauchy problem of parabolic-parabolic chemotaxis system}},
+J. Math. Pures Appl. \textbf{136} (2020), 203--238.
+
 \bibitem{NSS}
 T.~Nagai, T.~Senba and T.~Suzuki,
 \href{https://doi.org/10.32917/hmj/1206124609}{\emph{Chemotactic collapse in a parabolic system of mathematical biology}},
@@ -4416,11 +4918,21 @@ Hongyun Peng and Lingda Xu,
 ResearchGate preprint, December 7, 2026.
 \href{https://doi.org/10.13140/RG.2.2.13817.51046}{doi:10.13140/RG.2.2.13817.51046}.
 
+\bibitem{Schmidt}
+D.~S.~Schmidt,
+\href{https://doi.org/10.1070/RD2004v009n04ABEH000294}{\emph{The stability of the Thomson heptagon}},
+Regul. Chaotic Dyn. \textbf{9} (2004), no.~4, 519--528.
+
 \bibitem{SSV}
 Y.~Seki, Y.~Sugiyama and J.~J.~L.~Vel\'azquez,
 \href{https://doi.org/10.1088/0951-7715/26/2/319}{\emph{Multiple peak
 aggregations for the Keller--Segel system}}, Nonlinearity \textbf{26}
 (2013), no.~2, 319--352. \arxiv{1203.0916}.
+
+\bibitem{SSVpoints}
+Y.~Seki, Y.~Sugiyama and J.~J.~L.~Vel\'azquez,
+\href{https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/1892-03.pdf}{\emph{Multiple points blow-up for the Keller--Segel system}},
+RIMS K\^oky\^uroku \textbf{1892} (2014), 21--28.
 
 \bibitem{Soga}
 Y.~Soga, \emph{A sufficient condition for absence of mass quantization in a chemotaxis system with local sensing}, \arxiv{2505.10912} (2025).
